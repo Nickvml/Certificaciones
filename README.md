@@ -7,4 +7,4 @@ Estudiante de 3º del Grado en Ingeniería Informática en la **ESEI (Universida
 | **Certificado ASOC 2025** | Sistemas / Actividad Académica | [Ver PDF](./Certificado_ASOC_25_Vicente_Miño.pdf) |
 
 ---
-*Más proyectos académicos (Bases de Datos, Desarrollo Web, Scripting) disponibles en mi perfil principal de GitHub.*
+*Repositorio dedicado a certificaciones. Otros proyectos de automatización y desarrollo académico (Python, SQL, Web) disponibles en mi perfil o bajo petición.*
